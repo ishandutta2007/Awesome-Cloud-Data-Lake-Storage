@@ -176,3 +176,12 @@ An exhaustive directory of open-source ERP systems, programmable ledgers, self-h
 
 
 Every repository below is **sorted by live GitHub Stars_Count in descending order** and features a social Stars_Badge directly linking to its stargazers page:
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Cloud-Data-Lake-Storage&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Cloud-Data-Lake-Storage_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Cloud-Data-Lake-Storage_growth.svg">
+  </picture>
+</a>
