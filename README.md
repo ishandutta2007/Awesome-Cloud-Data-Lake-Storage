@@ -4,6 +4,15 @@
 
 # 🚀 Awesome Cloud Data Lake Storage
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Data-Lake-Storage/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Data-Lake-Storage?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Data-Lake-Storage/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Data-Lake-Storage?style=flat-square&color=blue" alt="GitHub Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Data-Lake-Storage/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-Data-Lake-Storage?style=flat-square&color=green" alt="License"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 > 🌟 A curated directory of leading Cloud Data Lake Storage platforms, S3-compatible object stores, open table formats, federated lakehouse query engines, and open-source storage, catalog, & analytics (`MinIO`, `Apache Iceberg`, `Delta Lake`, `DuckDB`, `ClickHouse`, `Trino`, `SeaweedFS`, `Ceph`, `lakeFS`) repositories.
 
 ---
@@ -94,11 +103,17 @@ Below is a detailed comparison of commercial Cloud Data Lake Storage, Federated 
 | **[Apache Polaris](https://github.com/apache/polaris)** [![GitHub stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers) | 🧭 Iceberg REST Catalog | Open-source, vendor-neutral Iceberg REST catalog for multi-engine interoperability and fine-grained governance. |
 | **[Project Nessie](https://github.com/projectnessie/nessie)** [![GitHub stars](https://img.shields.io/github/stars/projectnessie/nessie?style=social&color=white)](https://github.com/projectnessie/nessie/stargazers) | 🐉 Transactional Catalog | Git-like transactional catalog for Apache Iceberg data lakes enabling isolated branches and atomic multi-table commits. |
 
-## ⭐ Star History
+## 📈 Star History
 
-<a href="https://star-history.com/#ishandutta2007/Awesome-Cloud-Data-Lake-Storage&Timeline" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Cloud-Data-Lake-Storage_growth.svg">
-    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Cloud-Data-Lake-Storage_growth.svg">
-  </picture>
-</a>
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Data-Lake-Storage&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Data-Lake-Storage&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud Data Lake Storage**! 🙏 If you found this curated directory helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools and platforms
+- 📢 **Share** it with your data engineering and lakehouse community
+- ☕ **Buy me a coffee / Sponsor** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) to support ongoing curation and updates!
