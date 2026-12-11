@@ -150,3 +150,12 @@ Below is a detailed comparison of commercial Cloud Data Lake Storage, Federated 
 | **[MongoDB Atlas Data Federation](https://mongodb.com)** | **~$20B+ Public Market Cap** (NASDAQ: MDB) | 🍃 Serverless federated query and storage tiering engine querying live MongoDB clusters alongside AWS S3, Azure Blob, and HTTP data lakes via MQL. | BSON, JSON, Parquet, Avro, CSV, ORC, S3/Azure Blob cold archive & federated pipelines | **Usage-based** (Starts at **$5.00/TB of data scanned** + S3/Azure object storage pass-through rates) | **Permanent Free Tier**: **M0 Shared Cluster** (512 MB storage) + federated query sandbox in Atlas |
 
 | **[Starburst Galaxy](https://starburst.io)** | **$3.35B Valuation** ($414M+ raised, Series D unicorn; Trino creators) | 🌟 Fully managed **Trino** data lake analytics engine querying S3, GCS, ADLS, Iceberg, and Delta Lake directly without moving data. | Apache Iceberg, Delta Lake, Hive, Parquet, ORC, 50+ federated database & object connectors | **Credit-based** (Starts at **$0.25/credit** on-demand; Enterprise custom-quoted) | **Permanent Free Tier**: Up to **$500 in free usage credits** / ongoing free developer tier for small clusters |
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Cloud-Data-Lake-Storage&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Cloud-Data-Lake-Storage_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Cloud-Data-Lake-Storage_growth.svg">
+  </picture>
+</a>
